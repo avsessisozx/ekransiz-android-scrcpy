@@ -4,7 +4,7 @@ How to regain control of an Android phone whose display is physically gone — f
 
 **Tested on:** Xiaomi Redmi Note 10 Pro (`sweet` / `M2101K6G`), OrangeFox R12.1_3, Android 13 (`TQ3A.230901.001.B1`, userdebug), verity disabled (`vbmeta flags=0x3`).
 
-📖 **Full write-up:** [English](https://avsessisozx.github.io/ekransiz-android-scrcpy/) · [Türkçe](https://avsessisozx.github.io/ekransiz-android-scrcpy/tr/) · Türkçe README: [README.tr.md](README.tr.md)
+📖 **Full write-up:** [English](https://bengutamga.github.io/ekransiz-android-scrcpy/) · [Türkçe](https://bengutamga.github.io/ekransiz-android-scrcpy/tr/) · Türkçe README: [README.tr.md](README.tr.md)
 
 ---
 

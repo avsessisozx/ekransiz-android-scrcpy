@@ -4,7 +4,7 @@ Fiziksel ekranı sökülmüş bir Android telefonu PC'den, USB üzerinden **adb*
 
 **Test edilen cihaz:** Xiaomi Redmi Note 10 Pro (`sweet` / `M2101K6G`), OrangeFox R12.1_3, Android 13 (`TQ3A.230901.001.B1`, userdebug), verity kapalı (`vbmeta flags=0x3`).
 
-g��� **Makale:** [Türkçe](https://avsessisozx.github.io/ekransiz-android-scrcpy/tr/) · [English](https://avsessisozx.github.io/ekransiz-android-scrcpy/)
+g��� **Makale:** [Türkçe](https://bengutamga.github.io/ekransiz-android-scrcpy/tr/) · [English](https://bengutamga.github.io/ekransiz-android-scrcpy/)
 
 ---
 
