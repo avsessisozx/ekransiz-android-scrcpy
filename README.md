@@ -4,7 +4,7 @@ How to regain control of an Android phone whose display is physically gone — f
 
 **Tested on:** Xiaomi Redmi Note 10 Pro (`sweet` / `M2101K6G`), OrangeFox R12.1_3, Android 13 (`TQ3A.230901.001.B1`, userdebug), verity disabled (`vbmeta flags=0x3`).
 
-g��� **Full write-up:** [English](https://avsessisozx.github.io/ekransiz-android-scrcpy/) · [Türkçe](https://avsessisozx.github.io/ekransiz-android-scrcpy/tr/)
+📖 **Full write-up:** [English](https://avsessisozx.github.io/ekransiz-android-scrcpy/) · [Türkçe](https://avsessisozx.github.io/ekransiz-android-scrcpy/tr/) · Türkçe README: [README.tr.md](README.tr.md)
 
 ---
 
@@ -61,6 +61,7 @@ This repo covers the opposite case:
 - there is **no Magisk**, so the fix is an init script in `/system/etc/init` that runs at `sys.boot_completed`.
 
 No code from that project is used here. Both build on Google's adb and Genymobile's scrcpy.
+
 ## The lockscreen caveat
 
 The pattern/PIN screen is `FLAG_SECURE`, so screenshots and screen capture return black or fail (`SurfaceFlinger: FB is protected: PERMISSION_DENIED`). scrcpy shows a frozen frame there — input still works, so the credential can be typed blind. This project does **not** bypass the credential; you still need it to unlock.
